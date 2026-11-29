@@ -193,35 +193,3 @@ Data_science_project_British_Airways/
         └── temp_df.csv
 ```
 
-## Setup
-
-Requires Python 3.9 or later.
-
-```bash
-git clone <your-repo-url>
-cd Data_science_project_British_Airways
-
-python -m venv .venv
-source .venv/bin/activate        # Windows: .venv\Scripts\activate
-
-pip install numpy pandas matplotlib seaborn scikit-learn category_encoders openpyxl jupyter
-```
-
-## Usage
-
-**Task 1:** open `task1/Lounge Eligibility Lookup Template - Task 1_my_solution.xlsx` in Excel. The lookup table is on the first sheet and the justification is on the second.
-
-**Task 2:** run the notebooks in order from inside `task2/`, because they use relative paths:
-
-```bash
-cd task2
-jupyter notebook
-```
-
-1. `1.EDA_Feature_Engineering.ipynb` cleans the data and writes the train/test files to `generated_data/`.
-2. `2.Experiment 1.ipynb` to `5.Experiment 4.ipynb` each load `generated_data/`, then train and evaluate one model set-up.
-
-The `generated_data/` files are already included, so you can run any experiment notebook directly.
-
-## Tech stack
-Python · pandas · NumPy · scikit-learn · category_encoders · Matplotlib · Seaborn · Jupyter · Excel
