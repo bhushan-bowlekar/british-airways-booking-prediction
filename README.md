@@ -112,7 +112,7 @@ Every experiment uses the same pipeline: `TargetEncoder` for high-cardinality ca
 Best value in each row is in **bold**.
 
 ### Results
-All four set-ups perform within about 1 to 2 points of each other, so the choice of encoding matters much less than the model itself. **Experiment 1** was used as the final model.
+All four set-ups performance close to each other, so the choice of encoding matters much less than the model itself. **Experiment 1** was used as the final model.
 
 **Test confusion matrix (Experiment 1):**
 
