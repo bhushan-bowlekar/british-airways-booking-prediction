@@ -1,12 +1,5 @@
 # British Airways Data Science Project
 
-Two data science tasks from the British Airways virtual job simulation on Forage:
-
-1. **Lounge demand planning** (Excel): estimate what share of passengers in each lounge tier the airport needs to plan for, grouped by time of day and destination region.
-2. **Customer booking prediction** (Python): predict which customers will complete a flight booking, and find out what drives that decision.
-
----
-
 ## Task 1: Lounge eligibility lookup
 
 ### Goal
@@ -57,7 +50,7 @@ The full table and the written justification are in `Lounge Eligibility Lookup T
 ## Task 2: Predicting customer bookings
 
 ### Goal
-British Airways wants to identify customers who are likely to book **before** they make the decision, so it can target them with marketing and avoid spending on customers who won't book.
+British Airways wants to identify customers who are likely to book flight **before** they make the decision, so it can target them with marketing and avoid spending on customers who won't book.
 
 This is a binary classification problem (`booking_complete`: 1 = booked, 0 = did not book). Because the aim is to catch as many real bookers as possible, the main metric is **recall for class 1**, followed by F1, ROC-AUC and PR-AUC.
 
